@@ -9,8 +9,8 @@
       "author": "Skylo",
       "description": "Tác giả: Skylo — Chỉnh bố cục màn hình chính: số cột, số hàng, cỡ icon, khoảng cách, Dock và tên app.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.skylo.atrialite-0.4.json",
-      "sha256": "9f51b52d65feceaa25b0daa96e169db76c79df3055131f0341c08a33a3ef518f",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.skylo.atrialite-0.4.json",
+      "sha256": "4812b0df7e2b5f5ccafc87a120f661b158008d8050d5256f73ee77d964d1d1ee",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.skylo.atrialite.png"
     },
     {
@@ -20,8 +20,8 @@
       "author": "Skylo",
       "description": "Tác giả: Skylo — Chọn số cột, số hàng và cỡ icon trên màn hình chính.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.skylo.gridsize-0.3.json",
-      "sha256": "35467a7cdbac752d23db7b99a345e580308a00d7fcaca817ef3629930cc84cbd",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.skylo.gridsize-0.3.json",
+      "sha256": "5446d4e050cca5ded52fd8432b88ef5ddccc36c12ac9288325ad1ca7223a3df7",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.skylo.gridsize.png"
     },
     {
@@ -31,8 +31,8 @@
       "author": "Mr-P0tat00",
       "description": "Tác giả: Mr-P0tat00 — Chỉnh độ bo góc icon: tròn, vuông hoặc bo nhẹ. Có thêm viền icon.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.mrp0tat00.iconradius-1.0.json",
-      "sha256": "48b8c62b40a2d448477ba700d0efb28c00efb6f3c700af3d3523507eb13529c9",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.mrp0tat00.iconradius-1.0.json",
+      "sha256": "4b20ded7a2ebcfa45c6e791ade487cd03bd9f11fc8589b52f4e0a9d23471ab46",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.mrp0tat00.iconradius.png"
     },
     {
@@ -42,8 +42,8 @@
       "author": "Jond_ie · 007over汉化",
       "description": "Tác giả: Jond_ie · 007over汉化 — Đổi hình icon thành tròn, giọt nước, bánh quy và các kiểu khác.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johndie.iconshapes-1.0.3-zh1.json",
-      "sha256": "d8e04fc49339a695555e7377461233cc09bca56330d74e4380be0c499d80bb83",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johndie.iconshapes-1.0.3-zh1.json",
+      "sha256": "e955c242a40e43fa238fb5fcad738ab7a21a1da689d0072fd45e89b3abc243ce",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johndie.iconshapes.png"
     },
     {
@@ -53,8 +53,8 @@
       "author": "Spark、Dennis D. Bednarz、John Herry · 007over汉化",
       "description": "Tác giả: Spark、Dennis D. Bednarz、John Herry · 007over汉化 — Dùng theme icon SnowBoard, Anemone hoặc WinterBoard để thay icon app.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johnherry.snowboard-1.0-zh1.json",
-      "sha256": "9ea568e7d23fe03898737ca1a0f04caf2b33e1b46484714ab410015c45087564",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johnherry.snowboard-1.0-zh1.json",
+      "sha256": "b786c6995272ba1210883d39476d83f9665367582dfe11f09b1ddaeaed5eb2cc",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johnherry.snowboard.png"
     },
     {
@@ -64,8 +64,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Phóng to hoặc thu nhỏ icon màn hình chính và Dock, chỉnh khoảng cách dọc.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.homelayout-1.0.0.json",
-      "sha256": "e2f6b69ddc2e5dc485eb84e32b5d0fe4c3c459c19e35b0f1b29eed3f03181af3",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.homelayout-1.0.0.json",
+      "sha256": "cd99f5bca43ea7319014c6cf580789a6d370ac0a9464af38248521a36f190b2e",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.homelayout.png"
     },
     {
@@ -75,8 +75,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Ẩn hoặc hiện tên app riêng ở màn hình chính, thư mục và Dock.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.homelabels-1.0.0.json",
-      "sha256": "20932571598bacdcc16bd660a043e4ef5d6dd2c7c9746dc43be11f6d5dcfbbb0",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.homelabels-1.0.0.json",
+      "sha256": "14b142a93782b21842941045f891eccec4df444b637b86dcc1160efd115bb2e9",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.homelabels.png"
     },
     {
@@ -86,8 +86,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Ẩn chấm chỉ trang ở dưới màn hình chính.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.hidepagedots-1.0.0.json",
-      "sha256": "a4cd51e3c5d9681734632f939c4f744e4c191f476fe953fe6582bfec8862356f",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.hidepagedots-1.0.0.json",
+      "sha256": "8b3532bfbf8b4691836a273f6bed857a841bac532c5e574f618c995dd7b1fa63",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.hidepagedots.png"
     },
     {
@@ -97,8 +97,8 @@
       "author": "Aoiw · 007over汉化",
       "description": "Tác giả: Aoiw · 007over汉化 — Kéo thanh trượt để làm mờ hoặc rõ tên dưới icon.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/aoiw.labelalpha-1.1-zh1.json",
-      "sha256": "5e0ee8dc12c25cf521e30039f24e72235279eea18bedcf40e91b24ac36e97c67",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/aoiw.labelalpha-1.1-zh1.json",
+      "sha256": "f3bdf7d5f18b8da9a6823779e7146bb34f01782d00c6c233ac13370a05a5881b",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/aoiw.labelalpha.png"
     },
     {
@@ -108,8 +108,8 @@
       "author": "Jond_ie",
       "description": "Tác giả: Jond_ie — Dock nổi kiểu iPad, chứa tối đa 6 app, thêm app gần đây và Thư viện ứng dụng.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johndie.floatingdock-1.1.0.json",
-      "sha256": "b67594743b34da6bade824abe75416b66c017edbe97067e21b20fbf17607f784",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johndie.floatingdock-1.1.0.json",
+      "sha256": "e606637a26ea4229be3a74229cd4a8f9f8dd6f871982010fbbf5843fe38ffb59",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johndie.floatingdock.png"
     },
     {
@@ -119,8 +119,8 @@
       "author": "Alaaaya",
       "description": "Tác giả: Alaaaya — Thêm nhiều app vào Dock, đổi hình Dock, vuốt qua lại giữa các app.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.alaaya.arcdock-1.15.json",
-      "sha256": "c8a71a63fa4ad76358d6b1372ad8b524c2bb52ba4fe9f06bd2f7766a619565da",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.alaaya.arcdock-1.15.json",
+      "sha256": "2f8dd1c8f2f136c7045cb8fafec8979622b45f93d82cb81322291bc415686be3",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.alaaya.arcdock.png"
     },
     {
@@ -130,8 +130,8 @@
       "author": "Alaaaya",
       "description": "Tác giả: Alaaaya — Dock nhún, phình nhẹ hoặc nghiêng khi dùng.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.alaaya.dockmotion-1.0.json",
-      "sha256": "f9789ab0ab20defadac39589d64411f782bd41f7aba55bbe7c5b10b698039f5f",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.alaaya.dockmotion-1.0.json",
+      "sha256": "fbc349e1651c787df8e2117c13ddaa2fb4845d78e929eee63e644bfc9a52375d",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.alaaya.dockmotion.png"
     },
     {
@@ -141,8 +141,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Đặt số icon tối đa trong Dock, cả khi cầm dọc và ngang.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.dockiconcount-1.0.0.json",
-      "sha256": "dcd2520c1e514ec57b05f316816000a3009e2ae834f09553c4d12b71528f9fce",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.dockiconcount-1.0.0.json",
+      "sha256": "9ae84accaa2473bda296d568172a92173fdddb1f8098829f1dd106b9358098c7",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.dockiconcount.png"
     },
     {
@@ -152,8 +152,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Xóa nền mờ sau Dock, chỉ còn icon.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.hidedockbg-1.0.0.json",
-      "sha256": "5cd9f077452ee6e4ef870b924448e6eca4941646bcac7cacaf445cd719d34bde",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.hidedockbg-1.0.0.json",
+      "sha256": "65006c38ca736c23f04f5f287857218358dc39288ce6c916fb6080d2c0cddbb0",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.hidedockbg.png"
     },
     {
@@ -163,8 +163,8 @@
       "author": "Aoiw · 007over汉化",
       "description": "Tác giả: Aoiw · 007over汉化 — Kéo thanh trượt để chỉnh độ trong suốt của Dock.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/aoiw.dockalpha-1.1-zh1.json",
-      "sha256": "9a7799c4e2d55b2422d1e4329ef91a7df935330106959e9a64d7bb285bab05c4",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/aoiw.dockalpha-1.1-zh1.json",
+      "sha256": "e5807fa0c9c7c05ce75944bcd21ec9516ea2ef9c9e02cea7d367cc464a139b91",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/aoiw.dockalpha.png"
     },
     {
@@ -174,8 +174,8 @@
       "author": "Adnan (adnan120hz)",
       "description": "Tác giả: Adnan (adnan120hz) — Dock và nút tìm kiếm thành kính mờ tối.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.adnan120hz.dockfrosted-1.0.8.json",
-      "sha256": "f5bdaa2d06cbac3b80ffaa30700198b9d2fffb67be10c4fc2e017f55aef96a07",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.adnan120hz.dockfrosted-1.0.8.json",
+      "sha256": "514bbbe76d01b5c4eae12014c512fe027dcc0aab7b58c89e282cd2464a4bd122",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.adnan120hz.dockfrosted.png"
     },
     {
@@ -185,8 +185,8 @@
       "author": "Aoiw · 007over汉化",
       "description": "Tác giả: Aoiw · 007over汉化 — Màn hình chính kiểu Duo: Dock dọc bên phải, tuyết rơi, đồng hồ lớn góc trên trái.",
       "section": "Dock",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/aoiw.duohome-1.1-zh1.json",
-      "sha256": "34ce5ad8bb9c16b0ad4a2e5030cd714f4d1083df9cad179efa4ddb26c40db169",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/aoiw.duohome-1.1-zh1.json",
+      "sha256": "7f840d6ff092f38ceadb5a2eb6f801a5b69f468e2971005322769a04e203a873",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/aoiw.duohome.png"
     },
     {
@@ -196,8 +196,8 @@
       "author": "Lober26 · 007over汉化",
       "description": "Tác giả: Lober26 · 007over汉化 — Gộp pin, Wi-Fi và sóng di động thành vòng tròn bên phải thanh trạng thái.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.lober26.duobar.ring-1.1.0-zh1.json",
-      "sha256": "5b5a072f8e3a6f5668ef8bfc6210b9c1cf33006a6cf2a82176270619ec17b3d0",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.lober26.duobar.ring-1.1.0-zh1.json",
+      "sha256": "dca7dac48d2803217f7f58f302a4f3f27e596f72df381510b9a02a01477ae717",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.lober26.duobar.ring.png"
     },
     {
@@ -207,8 +207,8 @@
       "author": "Lober26",
       "description": "Tác giả: Lober26 — Gộp pin, Wi-Fi và sóng di động thành viên nang bên phải thanh trạng thái.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.lober26.duobar.capsule-1.1.0.json",
-      "sha256": "7f5bf00dc308bdd177160d23328ba55bc6283b51bc85a1a283eddaea06d8dd10",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.lober26.duobar.capsule-1.1.0.json",
+      "sha256": "dbd74496a44f4fecab2fb35d8cd0ecfe29a348f516e68fb494fab6624e1179f2",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.lober26.duobar.capsule.png"
     },
     {
@@ -219,8 +219,8 @@
       "description": "Tác giả: 34306 · 007over汉化 — Gộp pin, Wi-Fi, sóng di động và chế độ máy bay thành một biểu tượng tròn.",
       "section": "Thanh trạng thái",
       "only": "bar",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.34306.duobar-2.0-beta.1-zh1.json",
-      "sha256": "ea3b9dcb4300d822022c5d15ac7a487bbcff1e9edbe4fbfd77bec488b57ed3c9",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.34306.duobar-2.0-beta.1-zh1.json",
+      "sha256": "a02df1aeac622417429e86b5b501562bc93f7918166676921c671adda5a7f780",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.34306.duobar.png"
     },
     {
@@ -230,8 +230,8 @@
       "author": "Hann · 007over汉化",
       "description": "Tác giả: Hann · 007over汉化 — Dynamic Island thành kính trong mờ. Dùng cho iOS 27.0 đến 27.2.1.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.hann.glassisland-1.0-zh1.json",
-      "sha256": "990495ad0157792fa1b7791e011e3f93361e919e0300636e0338555c8b511e2e",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.hann.glassisland-1.0-zh1.json",
+      "sha256": "73b2da3c67c30328866c4ec7b5fba42eb2a193e1551f0a33f74f7e229b3928d2",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.hann.glassisland.png"
     },
     {
@@ -241,8 +241,8 @@
       "author": "John Herry",
       "description": "Tác giả: John Herry — Xóa nền đen của Dynamic Island, hoặc ẩn hẳn Dynamic Island.",
       "section": "Dynamic Island",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johnherry.dynamicislandliquidglass-1.4.json",
-      "sha256": "4e6fa11676b1eba6c1e0284180ca759c428f21e451e2bbc572629a41199ba324",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johnherry.dynamicislandliquidglass-1.4.json",
+      "sha256": "ded2b96e90b68d776bb41199e671411d50fbe2de117edbeaad32c51dc6782fbe",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johnherry.dynamicislandliquidglass.png"
     },
     {
@@ -252,8 +252,8 @@
       "author": "Aoiw · 007over汉化",
       "description": "Tác giả: Aoiw · 007over汉化 — Hiện giờ, sóng, Wi-Fi và pin quanh tai thỏ kiểu Dynamic Island.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/aoiw.dynamicisland-1.0-zh1.json",
-      "sha256": "16c30aca44fadba5001236fd4e197bdea1b4b35382ef1a329a8f06dd8ffb480b",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/aoiw.dynamicisland-1.0-zh1.json",
+      "sha256": "23d5bc3b89cc4edd68592610ab6fab527a4420209f5c4b999542abbcf3367c65",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/aoiw.dynamicisland.png"
     },
     {
@@ -263,8 +263,8 @@
       "author": "Alaaaya",
       "description": "Tác giả: Alaaaya — Thú cưng nhỏ đi, leo, treo và ngủ trên màn hình. Kéo thả được.",
       "section": "Dynamic Island",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.alaaya.islandpets-1.1.json",
-      "sha256": "c8cbee59bf66a0c88e3710991e37dab0887f0fd9656daf432ce8dbc4dfadc4a5",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.alaaya.islandpets-1.1.json",
+      "sha256": "002c06668cd30ac3551f01f0acd05b5c5b7203a1f8d9faa10fe6f6e64adb596b",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.alaaya.islandpets.png"
     },
     {
@@ -274,8 +274,8 @@
       "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
       "description": "Tác giả: Alexandra (Traurige), Neil Sardesai; port: Skylo — Pin có mặt cười, mặt buồn và phích cắm khi sạc.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.skylo.batterybuddy-0.2.json",
-      "sha256": "895301e79b26bbc4e42dc219191de0644032df2e937b8850eb46e4308ea899f5",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.skylo.batterybuddy-0.2.json",
+      "sha256": "61734f0731115925b032a053d10b62f921f125765695a44dd606a3ef09a7f222",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.skylo.batterybuddy.png"
     },
     {
@@ -285,8 +285,8 @@
       "author": "Hann · 007over汉化",
       "description": "Tác giả: Hann · 007over汉化 — Đổi icon pin thành kiểu iOS 26, tô màu theo phần trăm pin.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.hann.battery26-2.1-zh1.json",
-      "sha256": "cb2e71b0dddafbf005787f050ad7a8d35d9c9e6475a9209e92284f72eef876fd",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.hann.battery26-2.1-zh1.json",
+      "sha256": "95b85514bb9d96d90a22b9dbefd354692e048573a330ef34e30c9015c85ce96d",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.hann.battery26.png"
     },
     {
@@ -297,8 +297,8 @@
       "description": "Tác giả: SimplyRin — Đặt ảnh GIF động lên icon pin. Chọn GIF có sẵn, link hoặc file của bạn.",
       "section": "Thanh trạng thái",
       "only": "bar",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/pink.rin.batterygif-1.0.0.json",
-      "sha256": "272764130630f431eb712a818567f3ebc76bd9a1a85fcbe2329607dacd2e0cd2",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/pink.rin.batterygif-1.0.0.json",
+      "sha256": "300dfbabe793ba79c23fda48a3bd0b2f2d39c78c234f4b24945fee630f1c0594",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/pink.rin.batterygif.png"
     },
     {
@@ -308,8 +308,8 @@
       "author": "Shef · 007over汉化",
       "description": "Tác giả: Shef · 007over汉化 — Đổi tên nhà mạng trên thanh trạng thái thành chữ bạn muốn.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.shef.carriertext-1.2-zh1.json",
-      "sha256": "2b1ce4315e32e3dd3e39510d2f590df3a04b1db4b826bfe19d674e3a3a790482",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.shef.carriertext-1.2-zh1.json",
+      "sha256": "c652d6d22a5f263ef6811535bc9e8564da21d2709f4a0866fe139fab5e80a3ca",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.shef.carriertext.png"
     },
     {
@@ -319,8 +319,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Đổi tên nhà mạng, hỗ trợ máy 2 SIM và eSIM.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.carrieralias-1.0.0.json",
-      "sha256": "324a2113373b768c4cff1ab1dbbc12ef36160443d3a04818d6a71545ca680e1b",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.carrieralias-1.0.0.json",
+      "sha256": "4469f7ed4f906d52df616280ce2720dd623830260b5bc95372662f811ed39a3a",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.carrieralias.png"
     },
     {
@@ -330,8 +330,8 @@
       "author": "lxreeeeeeeeenz · 007over汉化",
       "description": "Tác giả: lxreeeeeeeeenz · 007over汉化 — Ẩn từng mục trên thanh trạng thái, ví dụ pin, Wi-Fi hoặc sóng.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.lxr.ghostbar-1.0-zh1.json",
-      "sha256": "61dc77cc08e23ac327fb773a1fbb3911c83eff3666df1ce7a26337632da50c46",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.lxr.ghostbar-1.0-zh1.json",
+      "sha256": "467dc85f73e6f01a30f472693caca645ec5ecda1c12265547b792887223035c8",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.lxr.ghostbar.png"
     },
     {
@@ -341,8 +341,8 @@
       "author": "Kade's Lab",
       "description": "Tác giả: Kade's Lab — Làm mờ icon Wi-Fi và sóng di động trên thanh trạng thái.",
       "section": "Thanh trạng thái",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/springboardaccents.quietbar-0.1.1.json",
-      "sha256": "dcd85b7dcde3480099b5f7fd70711661b03d80e8554d333ff5dc707612902ff5",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/springboardaccents.quietbar-0.1.1.json",
+      "sha256": "5359f88add362d2b320cb19bbd45df0d4145f1cef6589fd10e8c35d54bd5edb8",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/springboardaccents.quietbar.png"
     },
     {
@@ -352,8 +352,8 @@
       "author": "Adnan · 007over汉化",
       "description": "Tác giả: Adnan · 007over汉化 — Trung tâm điều khiển thành kính mờ tối kiểu iOS 18.",
       "section": "Trung tâm điều khiển",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.adnan120hz.ccblurrestore-1.6.5-zh1.json",
-      "sha256": "9969b36bf0d17f1e786908bd2d56f3d8dedca872f053866dc1ae77ed9d34d45c",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.adnan120hz.ccblurrestore-1.6.5-zh1.json",
+      "sha256": "308027842e61d48a988391df82abf7675617bee262557c92aa89ddfc3815ffa5",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.adnan120hz.ccblurrestore.png"
     },
     {
@@ -363,8 +363,8 @@
       "author": "Adnan (adnan120hz)",
       "description": "Tác giả: Adnan (adnan120hz) — Thanh tìm kiếm và thẻ trong Thư viện ứng dụng thành kính mờ tối.",
       "section": "App Library",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.adnan120hz.applibraryfrosted-1.0.5.json",
-      "sha256": "254b6706484a3aec310e6c3bad35527589a8917790646a43981588dff94a09a1",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.adnan120hz.applibraryfrosted-1.0.5.json",
+      "sha256": "7939b845963adf3034ae96f239bcdecabf46d8c8175d8d310078d027b90fed23",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.adnan120hz.applibraryfrosted.png"
     },
     {
@@ -374,8 +374,8 @@
       "author": "Cyanide (ported to jinsb)",
       "description": "Tác giả: Cyanide (ported to jinsb) — Màn hình đa nhiệm thành lưới kiểu iPad.",
       "section": "Trình chuyển ứng dụng",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.cyanide.appswitchergrid-1.0.0.json",
-      "sha256": "d070fc1d105ffea0fa0902506c4d5aea42df742a14055c50af512dd120478df3",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.cyanide.appswitchergrid-1.0.0.json",
+      "sha256": "bc504cd239dbccbc8199768b050c44f8dcb14f368d512928869e2ffbdbb46be8",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.cyanide.appswitchergrid.png"
     },
     {
@@ -385,8 +385,8 @@
       "author": "Alaaaya",
       "description": "Tác giả: Alaaaya — 15 kiểu giao diện cho cửa sổ nổi MilkyWay.",
       "section": "Đa nhiệm",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.alaaya.milkywaypro-1.2.json",
-      "sha256": "51b95c1ccdbf46c5455b3611b2f5b4832c97ded08e2739dbd67e69d42d5e666f",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.alaaya.milkywaypro-1.2.json",
+      "sha256": "153b06761b2eb37329e66afcc1c8da438018f0f617a10a87fcef7c16d8e01653",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.alaaya.milkywaypro.png"
     },
     {
@@ -396,8 +396,8 @@
       "author": "Alaaaya",
       "description": "Tác giả: Alaaaya — 10 kiểu thẻ đa nhiệm: đổi bo góc, màu nền, viền và cách xếp thẻ.",
       "section": "Đa nhiệm",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.alaaya.switcherstyle-1.3.json",
-      "sha256": "3532bab2882ae3fa34fdd193eff5d7f8459ab839ff490b78651108a1753f9a5a",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.alaaya.switcherstyle-1.3.json",
+      "sha256": "5bcaa5f4d4b1ddc407d0ac0812104dfeb9514c9bf84c923b8c4bad31721560ee",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.alaaya.switcherstyle.png"
     },
     {
@@ -407,8 +407,8 @@
       "author": "Mr-P0tat00 (after MDausch)",
       "description": "Tác giả: Mr-P0tat00 (after MDausch) — Chỉnh icon ổ khóa Face ID: vị trí, cỡ, màu, hoặc ẩn hẳn.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.mrp0tat00.latchkey-1.0.json",
-      "sha256": "49092fe99cb0c52a2c847ab9ea0389842e049340204a9dd351182693ab4b75b9",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.mrp0tat00.latchkey-1.0.json",
+      "sha256": "9043f6c64f835139470708be427b71b4f46a8ac59761618f7d3d2bebf4a07d05",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.mrp0tat00.latchkey.png"
     },
     {
@@ -418,8 +418,8 @@
       "author": "Mr-P0tat00",
       "description": "Tác giả: Mr-P0tat00 — Kéo đồng hồ màn hình khóa tới vị trí bạn muốn, chỉnh cỡ đồng hồ.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.mrp0tat00.timemover-1.0.json",
-      "sha256": "20042ef5dd87a3cf7abcb80883f11b5fd0d19f6d2e6f879b6557a21548d8fba7",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.mrp0tat00.timemover-1.0.json",
+      "sha256": "614fe2983c81447268e359846816ce0ef0a10a8afd4b1a36bc550c434113e045",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.mrp0tat00.timemover.png"
     },
     {
@@ -429,8 +429,8 @@
       "author": "Jond_ie",
       "description": "Tác giả: Jond_ie — Ẩn nút đèn pin, camera, giờ, ngày hoặc thanh trạng thái trên màn hình khóa.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johndie.cleanlock-1.1.1.json",
-      "sha256": "6397e98fe8f507d9456699cd9362e7036e012b80ec2d4e76ca48d8c503dabbcd",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johndie.cleanlock-1.1.1.json",
+      "sha256": "d506674660c1fe77f5151416a7ec34b0e1ce784de4337b85e2c6fe7ccf1e3e38",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johndie.cleanlock.png"
     },
     {
@@ -440,8 +440,8 @@
       "author": "John Herry",
       "description": "Tác giả: John Herry — Màn hình khóa kiểu vivo: nghiêng máy để lật ảnh, hoặc dùng video nền.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johnherry.vivostyle-1.2.json",
-      "sha256": "3c7ef0d26fccba4c4bc9608731cffa3e424cfc37274623227203ec75110e1ae3",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johnherry.vivostyle-1.2.json",
+      "sha256": "9e734c64f37f7a48c4e0181c3aeae6ada5f95588a90f3a37499dcb789a00e6de",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johnherry.vivostyle.png"
     },
     {
@@ -451,8 +451,8 @@
       "author": "jxyytf · 007over汉化",
       "description": "Tác giả: jxyytf · 007over汉化 — Phát video lặp làm nền màn hình khóa. Đặt file lockscreen.mov hoặc lockscreen.mp4 trong thư mục jinsb ở app Tệp.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.34306.videolockscreen-1.8-zh1.json",
-      "sha256": "1e92cf68fd4649b43d6f278f2e3e4a65471508bb002bf4cdaf19832c62b26c43",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.34306.videolockscreen-1.8-zh1.json",
+      "sha256": "2fbfd7e887bea5e8b8fa32a58356e9ecd21deb09ee8b88a8027096f0cdfc7289",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.34306.videolockscreen.png"
     },
     {
@@ -462,8 +462,8 @@
       "author": "jxyytf · 007over汉化",
       "description": "Tác giả: jxyytf · 007over汉化 — Hiện trang web hoặc hiệu ứng HTML sau màn hình khóa.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.34306.lockhtml-1.3-zh1.json",
-      "sha256": "4ae5907634ede71ef359001e96c51a48fde9c2b7d208c62605ea90175ab99e57",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.34306.lockhtml-1.3-zh1.json",
+      "sha256": "68cbeb971f5c82aca8b10fbf18b5cb5957e9bdf911187196d1b8a645ed380093",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.34306.lockhtml.png"
     },
     {
@@ -473,8 +473,8 @@
       "author": "rAze-ux",
       "description": "Tác giả: rAze-ux — Đồng hồ anime trên màn hình khóa, cập nhật mỗi giây.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/hvrizxn.animeclock-4.3.0.json",
-      "sha256": "217b37f2fcd45996b678951be729481c1f057eaae35c9dc0ea8cab3dba7f5901",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/hvrizxn.animeclock-4.3.0.json",
+      "sha256": "075d1d43efebad8a80161c252b1852772922ff5d6d7f67ce61aa1fc6e7a063d4",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/hvrizxn.animeclock.png"
     },
     {
@@ -484,8 +484,8 @@
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "Tác giả: Ginsu、jbjfnb666 · 007over汉化 — Thẻ nhạc màn hình khóa: ảnh bìa, tên bài, ca sĩ, thanh tiến trình và nút phát.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.ginsu.acies-1.0-zh1.json",
-      "sha256": "0bc088e2d176c313c6a2aca8ac7c037bb99f53a0c30e6bcd60b4db4587589fac",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.ginsu.acies-1.0-zh1.json",
+      "sha256": "1aa7d5bfe1a80049a63ff7724a1c080128630c98330377fb739f860aac17bf5e",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.ginsu.acies.png"
     },
     {
@@ -495,8 +495,8 @@
       "author": "Skylo",
       "description": "Tác giả: Skylo — Hiện bài nhạc đang phát ở cuối trang 1 màn hình chính.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.skylo.nowplaying-0.3.json",
-      "sha256": "1867e73a9b69102d9af3ecf535a39edc7f050ebb89e90f8da6f1a3816d6c70c4",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.skylo.nowplaying-0.3.json",
+      "sha256": "a1d59ee739b01d7255d4d66b85517861be24f3c646f85ac3211042cd034b117d",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.skylo.nowplaying.png"
     },
     {
@@ -506,8 +506,8 @@
       "author": "Skylo",
       "description": "Tác giả: Skylo — Nhân vật nhỏ sống trên màn hình chính: đi, trèo, ngủ, nhặt và ném được.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.skylo.sproutling-0.12.json",
-      "sha256": "e9a1bb98e0beccb8d8f0f1947b71e7cb75232023c5c0519f0d17957c80929a0d",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.skylo.sproutling-0.12.json",
+      "sha256": "e47bff2bd6e3ebd90940c0795861d2c5580f537131bc68a6a714d1eb5c5a0717",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.skylo.sproutling.png"
     },
     {
@@ -517,8 +517,8 @@
       "author": "Aoiw · 007over汉化",
       "description": "Tác giả: Aoiw · 007over汉化 — Tuyết rơi trên màn hình chính.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/aoiw.snowfall-1.1-zh1.json",
-      "sha256": "4f7f47bebd3694635203538fc0a72f780280f879f52a0a2caedc1d5ccc29ae15",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/aoiw.snowfall-1.1-zh1.json",
+      "sha256": "34a5b606e01c06d15384527d89304b3369649213835f7c2dec1c89cecaf38416",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/aoiw.snowfall.png"
     },
     {
@@ -528,8 +528,8 @@
       "author": "34306 · 007over汉化",
       "description": "Tác giả: 34306 · 007over汉化 — Tuyết rơi sau icon, trên hình nền màn hình chính.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.34306.snow-1.0-zh1.json",
-      "sha256": "1ea9bf3b529ecd757c94ba7249dbc423b2597e425bf67849f2eaa429b4074bba",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.34306.snow-1.0-zh1.json",
+      "sha256": "f8ae2fe15352a31fd3b88d94e583baac74361a35fc4697bb459f2015d273b08e",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.34306.snow.png"
     },
     {
@@ -539,8 +539,8 @@
       "author": "Jamie · 007over汉化",
       "description": "Tác giả: Jamie · 007over汉化 — Viền màn hình và thanh home chạy màu chuyển động.",
       "section": "Giao diện",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/dev.0ruka.chroma-0.1.0-zh1.json",
-      "sha256": "52f3efee1a97c82a3bdd0af39947c326fc18655b84c12022bb991ee8891d2d2a",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/dev.0ruka.chroma-0.1.0-zh1.json",
+      "sha256": "ae3d5a2b1036d05e679203a528270de0222000c2d583958bd40b4e998b7d0129",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/dev.0ruka.chroma.png"
     },
     {
@@ -550,8 +550,8 @@
       "author": "Jamie · 007over汉化",
       "description": "Tác giả: Jamie · 007over汉化 — Có thông báo thì viền màn hình sáng lên theo màu icon app.",
       "section": "Màn hình khoá",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/dev.0ruka.edgy-0.1.0-zh1.json",
-      "sha256": "2bafe79c5a8ac2c7722aa6221e1b1d36f4cac7d0f561ac4ac1799f38bf3df2b8",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/dev.0ruka.edgy-0.1.0-zh1.json",
+      "sha256": "00ebb844b564aa2cb5b874782564e250c7550ca9306b8970767beb323400336d",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/dev.0ruka.edgy.png"
     },
     {
@@ -561,8 +561,8 @@
       "author": "Mr-P0tat00",
       "description": "Tác giả: Mr-P0tat00 — Icon rơi, nảy và trượt theo độ nghiêng máy.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.mrp0tat00.gravitylite-1.1.json",
-      "sha256": "6c10197fccdec44de6d2422d225171e57f7d11857559d45f068318aee4d17fb1",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.mrp0tat00.gravitylite-1.1.json",
+      "sha256": "e404dcf20e189796ee76214d1f963af0fbddd2233c7c7a21d70d9c1bb716dfb6",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.mrp0tat00.gravitylite.png"
     },
     {
@@ -572,8 +572,8 @@
       "author": "Jake James, Jond_ie",
       "description": "Tác giả: Jake James, Jond_ie — Icon nảy khi mở và đóng app. Chỉnh được độ nảy.",
       "section": "Màn hình chính",
-      "file": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/packages/com.johndie.bounceit-1.0.1.json",
-      "sha256": "757dac8839b9333039293fc6bd527601a0da7984ad84bbb7dd071a4b5e9344eb",
+      "file": "https://raw.githubusercontent.com/AoiwWSG/aoiw-ui-source/main/packages/com.johndie.bounceit-1.0.1.json",
+      "sha256": "d2129632d46fd26a0b0251aa7d6df09e22558456199653127fb192e7d6e6d720",
       "icon": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/icons/com.johndie.bounceit.png"
     }
   ],

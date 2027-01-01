@@ -1,0 +1,20 @@
+{
+ "id": "aoiw.labelalpha",
+ "name": "Độ mờ nhãn icon",
+ "version": "1.1-zh1",
+ "author": "Aoiw · 007over汉化",
+ "description": "Tác giả: Aoiw · 007over汉化 — Kéo thanh trượt để làm mờ hoặc rõ tên dưới icon.",
+ "section": "Màn hình chính",
+ "prefs": [
+  {
+   "key": "alpha",
+   "title": "Độ mờ của nhãn",
+   "kind": "slider",
+   "default": 50,
+   "min": 0,
+   "max": 100,
+   "step": 5
+  }
+ ],
+ "script": "// LabelAlpha by Aoiw\nlet on = true;\nhook(\"SBIconView\", \"setIconLabelAlpha:\", (self, orig, alpha) => {\n  orig(on ? alpha * Number(pref(\"alpha\")) / 100 : alpha);\n});\nonSwitch(state => { on = state; log(\"LabelAlpha\", on ? \"on\" : \"off\"); });\n"
+}

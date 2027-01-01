@@ -1,0 +1,35 @@
+{
+ "id": "com.lxr.ghostbar",
+ "name": "Ẩn mục trạng thái",
+ "version": "1.0-zh1",
+ "author": "lxreeeeeeeeenz · 007over汉化",
+ "description": "Tác giả: lxreeeeeeeeenz · 007over汉化 — Ẩn từng mục trên thanh trạng thái, ví dụ pin, Wi-Fi hoặc sóng.",
+ "section": "Thanh trạng thái",
+ "prefs": [
+  {
+   "key": "hideWifi",
+   "title": "Ẩn Wi-Fi",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "hideSignal",
+   "title": "Tín hiệu ẩn",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "hideBattery",
+   "title": "Pin ẩn",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "hideClock",
+   "title": "Ẩn đồng hồ",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "function apply() {\n    var map = [\n        { key: \"hideWifi\",    cls: \"_UIStatusBarWifiSignalView\" },\n        { key: \"hideSignal\",  cls: \"_UIStatusBarCellularSignalView\" },\n        { key: \"hideBattery\", cls: \"_UIBatteryView\" },\n        { key: \"hideBattery\", cls: \"STUIStatusBarStaticBatteryView\" },\n        { key: \"hideClock\",   cls: \"_UIStatusBarStringView\" }\n    ];\n    for (var m = 0; m < map.length; m++) {\n        var hide = pref(map[m].key);\n        var vs = views(map[m].cls);\n        for (var i = 0; i < vs.length; i++)\n            vs[i].setAlpha_(hide ? 0 : 1);\n    }\n}\n\napply();\nevery(3, apply);\nonPrefs(apply);\n\nonSwitch(function(on) {\n    if (!on) {\n        var types = [\"_UIStatusBarWifiSignalView\", \"_UIStatusBarCellularSignalView\",\n                     \"_UIBatteryView\", \"STUIStatusBarStaticBatteryView\",\n                     \"_UIStatusBarStringView\"];\n        for (var t = 0; t < types.length; t++) {\n            var vs = views(types[t]);\n            for (var i = 0; i < vs.length; i++) vs[i].setAlpha_(1.0);\n        }\n    }\n});"
+}
