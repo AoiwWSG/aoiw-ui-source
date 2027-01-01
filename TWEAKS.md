@@ -1,0 +1,54 @@
+# Tweak custom giao diện đã lọc
+
+- **Atria Lite** — Màn hình chính — `com.skylo.atrialite`
+- **GridSize** — Màn hình chính — `com.skylo.gridsize`
+- **IconRadius** — Màn hình chính — `com.mrp0tat00.iconradius`
+- **Hình dạng icon** — Màn hình chính — `com.johndie.iconshapes`
+- **Engine chủ đề icon** — Màn hình chính — `com.johnherry.snowboard`
+- **Bố cục màn hình chính** — Màn hình chính — `com.cyanide.homelayout`
+- **Nhãn màn hình chính** — Màn hình chính — `com.cyanide.homelabels`
+- **Ẩn chấm trang** — Màn hình chính — `com.cyanide.hidepagedots`
+- **Độ mờ nhãn icon** — Màn hình chính — `aoiw.labelalpha`
+- **Floating Dock** — Màn hình chính — `com.johndie.floatingdock`
+- **ArcDock** — Dock — `com.alaaya.arcdock`
+- **DockMotion** — Dock — `com.alaaya.dockmotion`
+- **Số icon trong Dock** — Dock — `com.cyanide.dockiconcount`
+- **Ẩn nền Dock** — Dock — `com.cyanide.hidedockbg`
+- **Độ trong suốt** — Dock — `aoiw.dockalpha`
+- **Làm mờ Dock** — Dock — `com.adnan120hz.dockfrosted`
+- **Màn hình chính** — Dock — `aoiw.duohome`
+- **Thanh trạng thái vòng** — Thanh trạng thái — `com.lober26.duobar.ring`
+- **DuoBar Capsule** — Thanh trạng thái — `com.lober26.duobar.capsule`
+- **DuoBar 3 trong 1** — Thanh trạng thái — `com.34306.duobar`
+- **Kính lỏng Island** — Thanh trạng thái — `com.hann.glassisland`
+- **Dynamic Island trong** — Dynamic Island — `com.johnherry.dynamicislandliquidglass`
+- **Dynamic Island** — Thanh trạng thái — `aoiw.dynamicisland`
+- **IslandPets** — Dynamic Island — `com.alaaya.islandpets`
+- **BatteryBuddy** — Thanh trạng thái — `com.skylo.batterybuddy`
+- **Kiểu pin iOS 26** — Thanh trạng thái — `com.hann.battery26`
+- **BatteryGIF** — Thanh trạng thái — `pink.rin.batterygif`
+- **Tên nhà mạng tuỳ chỉnh** — Thanh trạng thái — `com.shef.carriertext`
+- **Đổi tên nhà mạng** — Thanh trạng thái — `com.cyanide.carrieralias`
+- **Ẩn mục trạng thái** — Thanh trạng thái — `com.lxr.ghostbar`
+- **Thanh trạng thái tĩnh** — Thanh trạng thái — `springboardaccents.quietbar`
+- **Control Center iOS 18** — Trung tâm điều khiển — `com.adnan120hz.ccblurrestore`
+- **Làm mờ App Library** — App Library — `com.adnan120hz.applibraryfrosted`
+- **Lưới App Switcher** — Trình chuyển ứng dụng — `com.cyanide.appswitchergrid`
+- **MilkyWay Pro** — Đa nhiệm — `com.alaaya.milkywaypro`
+- **SwitcherStyle** — Đa nhiệm — `com.alaaya.switcherstyle`
+- **LatchKey** — Màn hình khoá — `com.mrp0tat00.latchkey`
+- **TimeMover** — Màn hình khoá — `com.mrp0tat00.timemover`
+- **CleanLock** — Màn hình khoá — `com.johndie.cleanlock`
+- **VivoStyle** — Màn hình khoá — `com.johnherry.vivostyle`
+- **Video màn hình khoá** — Màn hình khoá — `com.34306.videolockscreen`
+- **Web màn hình khoá** — Màn hình khoá — `com.34306.lockhtml`
+- **Đồng hồ Anime** — Màn hình khoá — `hvrizxn.animeclock`
+- **Thẻ nhạc màn hình khoá** — Màn hình khoá — `com.ginsu.acies`
+- **Đang phát** — Màn hình chính — `com.skylo.nowplaying`
+- **Sproutling** — Màn hình chính — `com.skylo.sproutling`
+- **Tuyết rơi màn chính** — Màn hình chính — `aoiw.snowfall`
+- **Hình nền tuyết rơi** — Màn hình chính — `com.34306.snow`
+- **Viền màu chuyển động** — Giao diện — `dev.0ruka.chroma`
+- **Viền sáng thông báo** — Màn hình khoá — `dev.0ruka.edgy`
+- **Gravity Lite** — Màn hình chính — `com.mrp0tat00.gravitylite`
+- **Bounce It!** — Màn hình chính — `com.johndie.bounceit`
